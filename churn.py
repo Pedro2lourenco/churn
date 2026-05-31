@@ -22,7 +22,7 @@ plt.rcParams.update({
     "legend.frameon": False
 })
 
-df = pd.read_csv(r'C:\Users\Pedro\Documents\churn\telecom_churn.csv')
+df = pd.read_csv(r'telecom_churn.csv')
 
 y = df['Churn']
 
@@ -69,6 +69,6 @@ plt.plot(fpr,tpr,linestyle='--')
 plt.xlabel('False Positive')
 plt.ylabel('True Positive')
 
-path3 = r'C:\Users\Pedro\Documents\churn\telecom_roccurve.png'
+path3 = r'telecom_roccurve.png'
 plt.savefig(path3, dpi=300, bbox_inches='tight')
 plt.show()
